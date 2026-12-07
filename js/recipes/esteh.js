@@ -10,14 +10,14 @@ RECIPES.push({
   customer: {
     name: 'Pak Darto', role: 'warung owner', g: 'm',
     look: { skin: 3, hair: 'short', hairC: '#222', top: '#2b6cb0', outfit: 'shirt', hat: 'peci', mustache: true, old: true },
-    order: 'Good afternoon! It is really hot today, and my customers keep asking for something cold. Can you show me how to make iced sweet tea? Please use three spoons of sugar and lots of ice. Thank you!',
+    order: 'Good afternoon! It is really hot today, and my customers keep asking for something cold. Can you show me how to make iced sweet tea? Please use three tablespoons of sugar and lots of ice. Thank you!',
     orderId: 'Selamat siang! Hari ini panas sekali, pelanggan terus minta minuman dingin. Bisa tunjukkan cara membuat es teh manis? Pakai tiga sendok gula dan banyak es. Terima kasih!',
     q: {
       q: 'How sweet does Pak Darto want the tea?', id: 'Seberapa manis teh yang Pak Darto mau?',
       opts: [
-        { t: 'Three spoons of sugar', ok: 1, why: 'Benar! Dia bilang “Please use three spoons of sugar”.' },
+        { t: 'Three tablespoons of sugar', ok: 1, why: 'Benar! Dia bilang “Please use three tablespoons of sugar”.' },
         { t: 'No sugar at all', ok: 0, why: 'Dia minta teh MANIS dengan tiga sendok gula.' },
-        { t: 'Five teaspoons of honey', ok: 0, why: 'Tidak ada madu di pesanan. Dengarkan lagi: three spoons of sugar.' },
+        { t: 'Five teaspoons of honey', ok: 0, why: 'Tidak ada madu di pesanan. Dengarkan lagi: three tablespoons of sugar.' },
       ],
     },
   },
